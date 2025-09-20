@@ -1,0 +1,114 @@
+/* Smooth transition for all interactive elements */
+.card, .btn {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Card hover effect */
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Button hover effect */
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 123, 255, 0.4);
+}
+
+/* Navbar brand hover */
+.navbar-brand:hover {
+  color: #0d6efd !important;
+  transform: scale(1.05);
+}
+
+/* Footer subtle hover links (if any are added) */
+footer a {
+  color: #ffffff;
+  transition: color 0.3s;
+}
+footer a:hover {
+  color: #0d6efd;
+}
+
+/* --- Service Cards Hover --- */
+.card {
+  transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Team Images Hover --- */
+.card img {
+  transition: transform 0.4s ease-in-out;
+}
+
+.card img:hover {
+  transform: scale(1.08);
+  border-radius: 12px;
+}
+
+/* --- Clear Solid Navbar with Gradient Border --- */
+.custom-navbar {
+  background: #212529; /* solid dark */
+  border-bottom: 4px solid transparent;
+  border-image: linear-gradient(90deg, #0d6efd, #6610f2) 1;
+  padding: 12px 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+}
+
+/* Brand Hover */
+.navbar-brand {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.navbar-brand:hover {
+  transform: scale(1.1);
+  color: #0d6efd !important;
+}
+
+/* Nav Links */
+.nav-link {
+  position: relative;
+  margin: 0 10px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+/* Underline Animation */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #0d6efd;
+  transition: width 0.3s ease-in-out;
+}
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Active Link */
+.nav-link.active {
+  color: #0d6efd !important;
+  font-weight: bold;
+}
+
+/* Login Button */
+.login-btn {
+  border-radius: 30px;
+  transition: all 0.3s ease-in-out;
+}
+.login-btn:hover {
+  background: #0d6efd;
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(13, 110, 253, 0.6);
+  transform: translateY(-2px);
+}
